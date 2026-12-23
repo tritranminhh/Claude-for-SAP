@@ -1,0 +1,24 @@
+# local only
+.obsidian/
+node_modules/
+raw/
+.claude/settings.local.json
+.venv/
+.tmp*
+tmp*
+outputs
+
+# Sensitive environment configs — credentials and secrets must never be committed
+config/.env
+config/*.properties
+!config/*.example
+!config/*.properties.example
+
+__pycache__/
+
+# UI5 build output
+dist/
+archive.zip
+
+# Subagent-driven-development scratch: ledgers, briefs, review packages
+.superpowers/

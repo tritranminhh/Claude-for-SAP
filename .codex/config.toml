@@ -1,0 +1,37 @@
+# Codex project config. Mirrors .mcp.json (Claude Code).
+# Project-scoped MCP only loads for trusted projects (see ~/.codex/config.toml).
+# Replace the <path-to-...> placeholders with your local MCP server installs.
+# Reference: https://developers.openai.com/codex/extend/mcp
+
+[mcp_servers.fiori-mcp]
+command = "npx"
+args = ["-y", "@sap-ux/fiori-mcp-server"]
+
+[mcp_servers.ui5-mcp]
+command = "npx"
+args = ["-y", "@ui5/mcp-server"]
+
+[mcp_servers.mcp-abap-adt]
+command = "node"
+args = ["<path-to>/mcp-abap-adt/dist/index.js"]
+
+[mcp_servers.mcp-abap-abap-adt-api]
+command = "node"
+args = ["<path-to>/mcp-abap-abap-adt-api/dist/index.js"]
+
+[mcp_servers.mcp-abap-abap-adt-api-110]
+command = "node"
+args = ["<path-to>/mcp-abap-abap-adt-api/dist/index.js"]
+
+[mcp_servers.mcp-abap-abap-adt-api-110.env]
+SAP_CLIENT = "110"
+
+# Official SAP ADT MCP server (VS Code ADT extension, localhost:2236).
+# Bearer token read from ADT_MCP_TOKEN (load with scripts/load-env.ps1).
+[mcp_servers.adt-mcp-official]
+url = "http://localhost:2236/mcp"
+bearer_token_env_var = "ADT_MCP_TOKEN"
+
+[mcp_servers.drawio]
+command = "node"
+args = ["<path-to>/drawio-mcp/mcp-tool-server/src/index.js"]

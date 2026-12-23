@@ -1,0 +1,22 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "fiori-mcp": { "type": "local", "command": ["npx", "-y", "@sap-ux/fiori-mcp-server"], "enabled": true },
+    "ui5-mcp": { "type": "local", "command": ["npx", "-y", "@ui5/mcp-server"], "enabled": true },
+    "mcp-abap-adt": { "type": "local", "command": ["node", "{env:MCP_ABAP_ADT_PATH}"], "enabled": true },
+    "mcp-abap-abap-adt-api": { "type": "local", "command": ["node", "{env:MCP_ADT_EXTENDED_PATH}"], "enabled": true },
+    "mcp-abap-abap-adt-api-110": {
+      "type": "local",
+      "command": ["node", "{env:MCP_ADT_EXTENDED_PATH}"],
+      "environment": { "SAP_CLIENT": "110" },
+      "enabled": true
+    },
+    "adt-mcp-official": {
+      "type": "remote",
+      "url": "http://localhost:2236/mcp",
+      "headers": { "Authorization": "Bearer {env:ADT_MCP_TOKEN}" },
+      "enabled": true
+    },
+    "drawio": { "type": "local", "command": ["node", "{env:MCP_DRAWIO_PATH}"], "enabled": true }
+  }
+}

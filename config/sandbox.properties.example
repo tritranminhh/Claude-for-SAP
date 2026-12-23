@@ -1,0 +1,7 @@
+# Copy to config/<env>.properties (e.g. sandbox.properties) and fill in.
+# Used by scripts/use-sap-env.sh <env>. Credentials go in config/.env, not here.
+HOST=your-sap-host.example.com
+PORT=44300
+PROTOCOL=https
+SAP_CLIENT=100
+TLS_REJECT_UNAUTHORIZED=0

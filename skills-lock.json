@@ -1,0 +1,263 @@
+{
+  "version": 1,
+  "skills": {
+    "claude-automation-recommender": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/claude-automation-recommender/SKILL.md",
+      "computedHash": "53e019ec39ee0b8c6c0c35e543b58805a0d5b18a933a71e6aeab8f8a1133ca9a"
+    },
+    "claude-md-improver": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/claude-md-improver/SKILL.md",
+      "computedHash": "bf81073910892af9f372e6af0fe994d104c2091dd716014cb652544a138f6c35"
+    },
+    "dependency-upgrade": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/dependency-upgrade/SKILL.md",
+      "computedHash": "06d1ac6966a74861d1766de8db64520e95b3f7bd0f560ab9c5cbbab8899f864e"
+    },
+    "sap-abap": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-abap/skills/sap-abap/SKILL.md",
+      "computedHash": "659d3b61c86bad7b6d335ce5d3d92c5dcd03fa3b6a20ffac975a1bd13a9fd889"
+    },
+    "sap-abap-cds": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-abap-cds/skills/sap-abap-cds/SKILL.md",
+      "computedHash": "cdf11a5eb824651b6f2095ffa51ba300419a0531d39e30fbe475a47279569711"
+    },
+    "sap-ai-core": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-ai-core/skills/sap-ai-core/SKILL.md",
+      "computedHash": "cdfa0963e7a3f702f3a10f01664d27b705c51571291bd440e8335e3140f47dbd"
+    },
+    "sap-api-policy": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-api-policy/skills/sap-api-policy/SKILL.md",
+      "computedHash": "995e26dfbdfc8bcf6f24e3d13b24d3cb46ba89185a57c29efdb82e7c11b7a5d7"
+    },
+    "sap-api-style": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-api-style/skills/sap-api-style/SKILL.md",
+      "computedHash": "ef9f6f27951b24496a7ac47c9ff66a5f92b321fc31ecdd9d61b0de07c2cb2f40"
+    },
+    "sap-browser-automation": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-browser-automation/skills/sap-browser-automation/SKILL.md",
+      "computedHash": "d68bd1877aa18438c8c58a23882211d715f6ce77cc6d80b1a0321db7aac6f8bc"
+    },
+    "sap-btp-best-practices": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-btp-best-practices/skills/sap-btp-best-practices/SKILL.md",
+      "computedHash": "751ae9b9307a20880ab205942bb265bbc6ff24d190211d09da656265bf0e2a11"
+    },
+    "sap-btp-build-work-zone-advanced": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-btp-build-work-zone-advanced/skills/sap-btp-build-work-zone-advanced/SKILL.md",
+      "computedHash": "51a578649d99c9e1270c061691c63f75e7fab179ec669967813896cbc90fc85f"
+    },
+    "sap-btp-business-application-studio": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-btp-business-application-studio/skills/sap-btp-business-application-studio/SKILL.md",
+      "computedHash": "2740f0931ebab9d75f3294039381edbf4293594e39d6a9d2a4bab330f794df3f"
+    },
+    "sap-btp-cias": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-btp-cias/skills/sap-btp-cias/SKILL.md",
+      "computedHash": "0579896f9197fbe6aa20ed5a260285844a8c5cf24ad073b9f6404702e1761396"
+    },
+    "sap-btp-cloud-identity-services": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-btp-cloud-identity-services/skills/sap-btp-cloud-identity-services/SKILL.md",
+      "computedHash": "0ea81b81b4928d3f28149f7576c30a9b8d79058678788151c3c8fbb9aee7380d"
+    },
+    "sap-btp-cloud-logging": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-btp-cloud-logging/skills/sap-btp-cloud-logging/SKILL.md",
+      "computedHash": "4a2d7558a121729665282ca52e4fd24f4ff19725d3d41edd1ec3bbada5110ead"
+    },
+    "sap-btp-cloud-platform": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-btp-cloud-platform/skills/sap-btp-cloud-platform/SKILL.md",
+      "computedHash": "3ad0defccd0e40ece3bf22c2b374c0b2f405fe68df12d6d70327a2118a1f3d13"
+    },
+    "sap-btp-cloud-transport-management": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-btp-cloud-transport-management/skills/sap-btp-cloud-transport-management/SKILL.md",
+      "computedHash": "89396b2be27e2a72504c4e02ef37d68945867f262ade23bca327a2a6558ea54f"
+    },
+    "sap-btp-connectivity": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-btp-connectivity/skills/sap-btp-connectivity/SKILL.md",
+      "computedHash": "abe2b920205dd00fefff0778fa3d3b7fe5d9c2208c2f9eba9d1252f3352ed726"
+    },
+    "sap-btp-developer-guide": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-btp-developer-guide/skills/sap-btp-developer-guide/SKILL.md",
+      "computedHash": "4ac54f59f65176bb9625130a4ecd119704d285bc44edc021af43f4b3255124aa"
+    },
+    "sap-btp-integration-suite": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-btp-integration-suite/skills/sap-btp-integration-suite/SKILL.md",
+      "computedHash": "cf2492aa8806a29875d826358774c261f33e6793a406807258540f53dbc625aa"
+    },
+    "sap-btp-intelligent-situation-automation": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-btp-intelligent-situation-automation/skills/sap-btp-intelligent-situation-automation/SKILL.md",
+      "computedHash": "c4433cab9cb3c6d9238b2c8426421a069f2074881646d43aee93d06293dd0c98"
+    },
+    "sap-btp-job-scheduling": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-btp-job-scheduling/skills/sap-btp-job-scheduling/SKILL.md",
+      "computedHash": "f5bd707922211d48bb8da5272552035d9b2ddce8e2ac44522299da5f201708f0"
+    },
+    "sap-btp-master-data-integration": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-btp-master-data-integration/skills/sap-btp-master-data-integration/SKILL.md",
+      "computedHash": "b04b6c52e638f2d6873739ea1e71875720f7daabbb08f2f17d8a94e991f05b79"
+    },
+    "sap-btp-service-manager": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-btp-service-manager/skills/sap-btp-service-manager/SKILL.md",
+      "computedHash": "435b6017a50589ad8819c75c14ed4e19347a048f38f618a0696fd82e5b43b7ca"
+    },
+    "sap-bw-query": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-bw-query/skills/sap-bw-query/SKILL.md",
+      "computedHash": "89d696bce80a7f833ec5d962d54b9925144498e7bafbed4022862b728cbd0fd7"
+    },
+    "sap-cap-capire": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-cap-capire/skills/sap-cap-capire/SKILL.md",
+      "computedHash": "cddee23e5f6a80b2e36bc6e4087bcd6ed180280295fcb82cd8e3f5949bf35649"
+    },
+    "sap-cloud-sdk-ai": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-cloud-sdk-ai/skills/sap-cloud-sdk-ai/SKILL.md",
+      "computedHash": "fa3b21a26abe6089861a99e226cfba79db4a5dbb1fb70a060ac492f184666d42"
+    },
+    "sap-cloud-sdk-ai-python": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-cloud-sdk-ai-python/skills/sap-cloud-sdk-ai-python/SKILL.md",
+      "computedHash": "47b3c8b2fdff5a010b88f91947c7760019d02a9013726e665f1889ecf0122550"
+    },
+    "sap-datasphere": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-datasphere/skills/sap-datasphere/SKILL.md",
+      "computedHash": "72d68f99bc39c66f5b800d1466340bc1f4896453fd86c96874d7bd840b29c5df"
+    },
+    "sap-dependency-security": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-dependency-security/skills/sap-dependency-security/SKILL.md",
+      "computedHash": "d83b030f2f2e4aef0813f432d7721068810c77ff5110fd5b07e3dd41dfbce616"
+    },
+    "sap-fiori-tools": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-fiori-tools/skills/sap-fiori-tools/SKILL.md",
+      "computedHash": "6c14865adf2dc784269438c9b2726ad4c5c404982110d4e01dd0b1f34d084a98"
+    },
+    "sap-hana-cli": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-hana-cli/skills/sap-hana-cli/SKILL.md",
+      "computedHash": "3e19da1f9ae8dfa1fa1775e012f79e4b9f5872de382cba1d1dc5471c2aaffc60"
+    },
+    "sap-hana-cloud-data-intelligence": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-hana-cloud-data-intelligence/skills/sap-hana-cloud-data-intelligence/SKILL.md",
+      "computedHash": "2d3480d45f3da50706859388dd5d348a9cf7d993c356022ebb8aa8ea9d157f6a"
+    },
+    "sap-hana-ml": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-hana-ml/skills/sap-hana-ml/SKILL.md",
+      "computedHash": "2b129a9ac63e06adfaabe33e8378d8cd3e830ecb85ae57a210ec73ad5e78fae7"
+    },
+    "sap-rpt1": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-rpt1/skills/sap-rpt1/SKILL.md",
+      "computedHash": "c69d4cadcf2a71f529bd87bd558908ae0a0959bfeec962ef46bba208c219baa8"
+    },
+    "sap-sac-custom-widget": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-sac-custom-widget/skills/sap-sac-custom-widget/SKILL.md",
+      "computedHash": "acf7a801b3b5079c01270e2262d744eee50282e5c6dae5e9dbeeddce15e3ffa9"
+    },
+    "sap-sac-planning": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-sac-planning/skills/sap-sac-planning/SKILL.md",
+      "computedHash": "c723f9d2bbefb3ce9a08b921bf4b3f8ab14eb5f397e77faa32a1b2c2311a446f"
+    },
+    "sap-sac-scripting": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-sac-scripting/skills/sap-sac-scripting/SKILL.md",
+      "computedHash": "db3242ef668986cabc48dd44211cce4053581194bd7624cee039179c12ebec75"
+    },
+    "sap-sac-test-automation": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-sac-test-automation/skills/sap-sac-test-automation/SKILL.md",
+      "computedHash": "8f73e266bb1fde775e903fa5c4c6b97ddb71204a9c70bc7be04f9a699831bfa2"
+    },
+    "sap-sqlscript": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sap-sqlscript/skills/sap-sqlscript/SKILL.md",
+      "computedHash": "0d2d843548c7366a0bfd75c37c78cb8618eaf36c3c63b0447c97d083e41c3fd0"
+    },
+    "sapui5": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sapui5/skills/sapui5/SKILL.md",
+      "computedHash": "65b1cfe922eb4d510b8b302e85744506bbb827024481df2be1d744e0fd27969a"
+    },
+    "sapui5-cli": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sapui5-cli/skills/sapui5-cli/SKILL.md",
+      "computedHash": "cbb314bc2e99aaf88d52192c67ef3b342c70008cf31ed313801fadecd0554dfb"
+    },
+    "sapui5-linter": {
+      "source": "secondsky/sap-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/sapui5-linter/skills/sapui5-linter/SKILL.md",
+      "computedHash": "30ac804702b8619a1c8f422729934e39090fdc2d2c4d17b47333c544f2b37f59"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "cpisync": "0.2.0",
+  "tenant": {
+    "management_host": "${CPI_URI}",
+    "credential": {
+      "oauth_client_credentials": {
+        "client_id": "${CPI_CLIENT_ID}",
+        "client_secret_environment_variable": "CPI_CLIENT_SECRET",
+        "token_endpoint_url": "${CPI_TOKEN_URI}"
+      }
+    }
+  },
+  "packages": {
+    "local_dir": "../../src/cpi",
+    "zip_extraction": "enabled",
+    "prop_comment_removal": "enabled",
+    "filter_rules": [
+      { "type": "regex", "pattern": ".*", "operation": "include" }
+    ]
+  }
+}

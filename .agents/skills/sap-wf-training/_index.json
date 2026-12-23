@@ -1,0 +1,229 @@
+{
+  "source_url": "https://learning.sap.com/courses/sap-workflow-overview-basics-strategy-and-extensibility",
+  "source_format": "learning.sap.com",
+  "product": "BIT602",
+  "deliverable": "sap-workflow-overview-basics-strategy-and-extensibility",
+  "version": "1",
+  "language": "en-US",
+  "course_title": "SAP Workflow – Overview, Basics, Strategy and Extensibility",
+  "crawled_at": "2026-08-05 15:00:34",
+  "content_endpoint": "https://learning.sap.com/courses/{slug}/{lesson}",
+  "topics": [
+    {
+      "n": 1,
+      "title": "Explaining Workflow at SAP and in SAP S/4HANA",
+      "depth": 0,
+      "unit": "Exploring Workflows and SAP Fiori Usage",
+      "minutes": 10,
+      "loio": "explaining-workflow-at-sap-and-in-sap-s-4hana",
+      "file": "01-explaining-workflow-at-sap-and-in-sap-s-4hana.md"
+    },
+    {
+      "n": 2,
+      "title": "Using SAP Fiori",
+      "depth": 1,
+      "unit": "Exploring Workflows and SAP Fiori Usage",
+      "minutes": 55,
+      "loio": "using-sap-fiori-1",
+      "file": "02-using-sap-fiori.md"
+    },
+    {
+      "n": 3,
+      "title": "Installing and Setting Up the My Inbox App",
+      "depth": 0,
+      "unit": "Setting Up and Configuring My Inbox App",
+      "minutes": 25,
+      "loio": "installing-and-setting-up-the-my-inbox-app",
+      "file": "03-installing-and-setting-up-the-my-inbox-app.md"
+    },
+    {
+      "n": 4,
+      "title": "Accessing My Inbox and Further Apps",
+      "depth": 1,
+      "unit": "Setting Up and Configuring My Inbox App",
+      "minutes": 60,
+      "loio": "accessing-my-inbox-and-further-apps",
+      "file": "04-accessing-my-inbox-and-further-apps.md"
+    },
+    {
+      "n": 5,
+      "title": "Adding a BWF System as a Task Provider",
+      "depth": 1,
+      "unit": "Setting Up and Configuring My Inbox App",
+      "minutes": 10,
+      "loio": "adding-a-bwf-system-as-a-task-provider",
+      "file": "05-adding-a-bwf-system-as-a-task-provider.md"
+    },
+    {
+      "n": 6,
+      "title": "Adding a SAP BPM System as a Task Provider",
+      "depth": 1,
+      "unit": "Setting Up and Configuring My Inbox App",
+      "minutes": 10,
+      "loio": "adding-a-sap-bpm-system-as-a-task-provider",
+      "file": "06-adding-a-sap-bpm-system-as-a-task-provider.md"
+    },
+    {
+      "n": 7,
+      "title": "Defining the Gateway Scenario and Catalogs",
+      "depth": 1,
+      "unit": "Setting Up and Configuring My Inbox App",
+      "minutes": 10,
+      "loio": "defining-the-gateway-scenario-and-catalogs",
+      "file": "07-defining-the-gateway-scenario-and-catalogs.md"
+    },
+    {
+      "n": 8,
+      "title": "Using the Task Gateway Service",
+      "depth": 1,
+      "unit": "Setting Up and Configuring My Inbox App",
+      "minutes": 26,
+      "loio": "using-the-task-gateway-service",
+      "file": "08-using-the-task-gateway-service.md"
+    },
+    {
+      "n": 9,
+      "title": "Performing Further Settings",
+      "depth": 1,
+      "unit": "Setting Up and Configuring My Inbox App",
+      "minutes": 52,
+      "loio": "performing-further-settings",
+      "file": "09-performing-further-settings.md"
+    },
+    {
+      "n": 10,
+      "title": "Implementing BAdIs",
+      "depth": 1,
+      "unit": "Setting Up and Configuring My Inbox App",
+      "minutes": 35,
+      "loio": "implementing-badis",
+      "file": "10-implementing-badis.md"
+    },
+    {
+      "n": 11,
+      "title": "Explaining the Work Item Visualization in the My Inbox App",
+      "depth": 1,
+      "unit": "Setting Up and Configuring My Inbox App",
+      "minutes": 20,
+      "loio": "explaining-the-work-item-visualization-in-the-my-inbox-app",
+      "file": "11-explaining-the-work-item-visualization-in-the-my-inbox-app.md"
+    },
+    {
+      "n": 12,
+      "title": "Creating Dynamic Attributes for SWF_USER_ATTR",
+      "depth": 1,
+      "unit": "Setting Up and Configuring My Inbox App",
+      "minutes": 10,
+      "loio": "creating-dynamic-attributes-for-swf-user-attr",
+      "file": "12-creating-dynamic-attributes-for-swf-user-attr.md"
+    },
+    {
+      "n": 13,
+      "title": "Explaining Flexible Workflow",
+      "depth": 0,
+      "unit": "Exploring Flexible Workflow",
+      "minutes": 105,
+      "loio": "explaining-flexible-workflow",
+      "file": "13-explaining-flexible-workflow.md"
+    },
+    {
+      "n": 14,
+      "title": "Using a Workflow Scenario",
+      "depth": 1,
+      "unit": "Exploring Flexible Workflow",
+      "minutes": 25,
+      "loio": "using-a-workflow-scenario",
+      "file": "14-using-a-workflow-scenario.md"
+    },
+    {
+      "n": 15,
+      "title": "Explaining SAP Fiori Applications and Building Blocks for Flexible Workflow",
+      "depth": 1,
+      "unit": "Exploring Flexible Workflow",
+      "minutes": 35,
+      "loio": "explaining-sap-fiori-applications-and-building-blocks-for-flexible-workflow",
+      "file": "15-explaining-sap-fiori-applications-and-building-blocks-for-fl.md"
+    },
+    {
+      "n": 16,
+      "title": "Creating Push Notifications for the SAP Fiori Launchpad",
+      "depth": 1,
+      "unit": "Exploring Flexible Workflow",
+      "minutes": 25,
+      "loio": "creating-push-notifications-for-the-sap-fiori-launchpad",
+      "file": "16-creating-push-notifications-for-the-sap-fiori-launchpad.md"
+    },
+    {
+      "n": 17,
+      "title": "Explaining SAP S/4HANA Cloud Workflow",
+      "depth": 1,
+      "unit": "Exploring Flexible Workflow",
+      "minutes": 10,
+      "loio": "explaining-sap-s-4hana-cloud-workflow",
+      "file": "17-explaining-sap-s-4hana-cloud-workflow.md"
+    },
+    {
+      "n": 18,
+      "title": "Explaining Responsibility Management",
+      "depth": 1,
+      "unit": "Exploring Flexible Workflow",
+      "minutes": 25,
+      "loio": "explaining-responsibility-management",
+      "file": "18-explaining-responsibility-management.md"
+    },
+    {
+      "n": 19,
+      "title": "Introducing SAP Build Process Automation",
+      "depth": 0,
+      "unit": "Understanding SAP Build Process Automation",
+      "minutes": 10,
+      "loio": "introducing-sap-build-process-automation-1",
+      "file": "19-introducing-sap-build-process-automation.md"
+    },
+    {
+      "n": 20,
+      "title": "Using workflow capability of SAP BTP for Workflow Application Development",
+      "depth": 1,
+      "unit": "Understanding SAP Build Process Automation",
+      "minutes": 10,
+      "loio": "using-workflow-capability-of-sap-btp-for-workflow-application-development",
+      "file": "20-using-workflow-capability-of-sap-btp-for-workflow-applicatio.md"
+    },
+    {
+      "n": 21,
+      "title": "Explaining Integration Between SAP Build Process Automation and S/4HANA / SAP ECC",
+      "depth": 1,
+      "unit": "Understanding SAP Build Process Automation",
+      "minutes": 10,
+      "loio": "explaining-integration-between-sap-build-process-automation-and-s-4hana-sap-ecc",
+      "file": "21-explaining-integration-between-sap-build-process-automation.md"
+    },
+    {
+      "n": 22,
+      "title": "Monitoring of ABAP Workflows in Process Visibility",
+      "depth": 1,
+      "unit": "Understanding SAP Build Process Automation",
+      "minutes": 10,
+      "loio": "monitoring-of-abap-workflows-in-process-visibility",
+      "file": "22-monitoring-of-abap-workflows-in-process-visibility.md"
+    },
+    {
+      "n": 23,
+      "title": "Discussing Strategy Recommendations for Enterprise Workflow with SAP",
+      "depth": 0,
+      "unit": "Evaluating Strategy Recommendations and Migration Options",
+      "minutes": 10,
+      "loio": "discussing-strategy-recommendations-for-enterprise-workflow-with-sap",
+      "file": "23-discussing-strategy-recommendations-for-enterprise-workflow.md"
+    },
+    {
+      "n": 24,
+      "title": "Discussing Migration Options for Existing Workflows",
+      "depth": 1,
+      "unit": "Evaluating Strategy Recommendations and Migration Options",
+      "minutes": 10,
+      "loio": "discussing-migration-options-for-existing-workflows",
+      "file": "24-discussing-migration-options-for-existing-workflows.md"
+    }
+  ]
+}
